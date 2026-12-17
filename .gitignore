@@ -1,0 +1,16 @@
+/dist/
+/terraform-provider-casperlab
+/terraform-provider-casperlab.exe
+.terraform/
+.terraform.lock.hcl
+*.tfstate*
+*.tfvars*
+*.tfplan
+crash*.log
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.DS_Store
